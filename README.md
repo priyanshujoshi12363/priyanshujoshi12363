@@ -12,119 +12,101 @@
 
 <br />
 
-### `01` &nbsp;about
-
-I build AI that does things: agents that act on a real computer, models that run on small devices, and the systems software underneath them. I'm a second-year B.Tech AIML student at Parul University, Vadodara, and the founder of **KNOC8**.
-
-I like to work all the way down the stack. One week it's a Next.js product, the next it's an HTTP server in ARM64 assembly, an ESP32 with a face, or a layer-by-layer scan of a 3B-parameter transformer.
-
-```js
-const priyanshu = {
-  building:  ["Knoc8 Hardware AI Agent", "Nigixmosha", "KnocOS"],
-  stack:     "agents → backends → embedded → assembly → silicon",
-  studying:  ["operating systems", "computer architecture", "RISC-V & ARM", "deep learning"],
-  record:    "India AI Impact Buildathon finalist · SIH · Kanad S.H.I.E.L.D. 2026",
-  mantra:    "learn continuously, experiment fearlessly, execute relentlessly",
-};
-```
-
-<img src="assets/divider.svg" width="100%" alt="" />
-
-### `02` &nbsp;KNOC8
-
-<a href="https://github.com/priyanshujoshi12363/knoc8-user"><img src="assets/knoc8-agent.svg" width="100%" alt="Knoc8 Hardware AI Agent — a tiny desk companion that runs your Windows PC by voice. Private, fully local." /></a>
-
-<a href="https://github.com/priyanshujoshi12363/Knoc8"><img src="assets/knoc8.svg" width="100%" alt="KNOC8 — from intelligence to silicon: Hardware AI Agent, Nigixmosha, KnocOS, KnocLM Studio, KNOC8 Silicon" /></a>
-
-<img src="assets/divider.svg" width="100%" alt="" />
-
-### `03` &nbsp;agentic AI
-
-<table>
-  <tr>
-    <td width="50%"><a href="https://github.com/priyanshujoshi12363/nigixmosha"><img src="assets/nigixmosha.svg" width="100%" alt="Nigixmosha" /></a></td>
-    <td width="50%"><a href="https://github.com/priyanshujoshi12363/Crime-Gpt"><img src="assets/crimegpt.svg" width="100%" alt="CrimeGPT" /></a></td>
-  </tr>
-  <tr>
-    <td width="50%"><a href="https://github.com/priyanshujoshi12363/knoc_interview"><img src="assets/knoc-interview.svg" width="100%" alt="Knoc Interview" /></a></td>
-    <td width="50%"><a href="https://github.com/priyanshujoshi12363/Trust"><img src="assets/trust-ai.svg" width="100%" alt="trust-ai" /></a></td>
-  </tr>
-</table>
-
-### `04` &nbsp;AI + hardware
-
-<table>
-  <tr>
-    <td width="50%"><a href="https://github.com/priyanshujoshi12363/voice_assistant_upgrade"><img src="assets/voice-assistant.svg" width="100%" alt="ESP32 Voice Assistant" /></a></td>
-    <td width="50%"><a href="https://github.com/priyanshujoshi12363/video_sos_detection"><img src="assets/sos-detection.svg" width="100%" alt="SOS Signal Detection" /></a></td>
-  </tr>
-  <tr>
-    <td width="50%"><a href="https://github.com/priyanshujoshi12363/crashing_alert_devices-"><img src="assets/crash-alert.svg" width="100%" alt="Crash Alert Device" /></a></td>
-    <td width="50%"><a href="https://github.com/priyanshujoshi12363/gesture_control_game"><img src="assets/gesture-controller.svg" width="100%" alt="Motion Controller" /></a></td>
-  </tr>
-</table>
-
-### `05` &nbsp;systems & research
-
-<table>
-  <tr>
-    <td width="50%"><a href="https://github.com/priyanshujoshi12363/assemble_web_server_library"><img src="assets/arm64-server.svg" width="100%" alt="ARM64 Web Server" /></a></td>
-    <td width="50%"><a href="https://github.com/priyanshujoshi12363/ai_launcher"><img src="assets/ai-launcher.svg" width="100%" alt="AI Launcher" /></a></td>
-  </tr>
-  <tr>
-    <td width="50%"><a href="https://github.com/priyanshujoshi12363/Morse-Chat"><img src="assets/morse-chat.svg" width="100%" alt="Morse-Chat" /></a></td>
-    <td width="50%"><a href="https://github.com/priyanshujoshi12363/transformer-parameter-sensitivity"><img src="assets/qwen-sensitivity.svg" width="100%" alt="Layer Sensitivity" /></a></td>
-  </tr>
-</table>
-
-### `06` &nbsp;also shipped
-
-| | | |
-|:--|:--|:--|
-| [**Gig Guard**](https://github.com/priyanshujoshi12363/gig_guard) | Income protection for delivery partners: ML risk scoring, automatic payouts when rain, bad air or curfews stop work | `full-stack` `ml` |
-| [**Aarogya Kiosk**](https://github.com/priyanshujoshi12363/KIOSK-AI_BASED_TELEMEDICINE) | AI telemedicine kiosk for rural India: biometric check-in, multilingual voice agent (SIH1325) | `ai agent` `hardware` |
-| [**Swasth AI**](https://github.com/priyanshujoshi12363/swasth_ai) | Health platform backend: ABHA linking, consultations, emergencies, voice intake, face search | `backend` |
-| [**AI Clinic**](https://github.com/priyanshujoshi12363/Ai_Clinic) | AI clinical case-taking for the Ministry of Ayush (SIH 2026), Electron + React | `desktop` `ai` |
-| [**Sukobin**](https://github.com/priyanshujoshi12363/sukobin_sih) | Parcel logistics for the hills: route planning and driver matching for the last mile | `full-stack` |
-| [**CodeSeek V2**](https://github.com/priyanshujoshi12363/code-seek) | AI-assisted code help and dev-workflow automation | `ai` `dev tools` |
-| [**ShieldBlock**](https://github.com/priyanshujoshi12363/ads-blocker) | Manifest V3 ad, tracker and YouTube-ad blocker; nothing leaves the browser | `extension` |
-| [**ReLeaf**](https://github.com/priyanshujoshi12363/Releaf) | Gamified climate education: modules, XP, clans and an AI EcoBot | `full-stack` |
-| [**RISC-V lab**](https://github.com/priyanshujoshi12363/riscv-lab) | Learning how a CPU works from the instruction level up | `systems` |
-| [**Gesture MP3**](https://github.com/priyanshujoshi12363/audio_controller) | Tilt to skip and pause: Arduino, MPU6050 and DFPlayer | `hardware` |
-
-<img src="assets/divider.svg" width="100%" alt="" />
-
-### `07` &nbsp;stack
-
-<table>
-  <tr><td><code>languages</code></td><td><img src="https://skillicons.dev/icons?i=cpp,c,py,ts,js,kotlin,java&theme=dark" height="40" alt="C++, C, Python, TypeScript, JavaScript, Kotlin, Java" /></td></tr>
-  <tr><td><code>ai / ml</code></td><td><img src="https://skillicons.dev/icons?i=pytorch,sklearn,opencv&theme=dark" height="40" alt="PyTorch, scikit-learn, OpenCV" /></td></tr>
-  <tr><td><code>hardware</code></td><td><img src="https://skillicons.dev/icons?i=arduino,raspberrypi,cmake,linux&theme=dark" height="40" alt="Arduino, Raspberry Pi, CMake, Linux" /></td></tr>
-  <tr><td><code>backend</code></td><td><img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,mongodb,postgres,mysql,firebase,sqlite&theme=dark" height="40" alt="Node.js, Express, FastAPI, MongoDB, Postgres, MySQL, Firebase, SQLite" /></td></tr>
-  <tr><td><code>frontend</code></td><td><img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite,threejs,electron,androidstudio&theme=dark" height="40" alt="React, Next.js, Tailwind, Vite, Three.js, Electron, Android" /></td></tr>
-  <tr><td><code>ship</code></td><td><img src="https://skillicons.dev/icons?i=docker,nginx,githubactions,vercel,netlify,git,postman&theme=dark" height="40" alt="Docker, Nginx, GitHub Actions, Vercel, Netlify, Git, Postman" /></td></tr>
-</table>
-
-<sub>also: ARM64 & RISC-V assembly, ESP32 / ESP-IDF, MPU6050, MediaPipe, ESP-NOW, WebSockets, React Native, Expo, Socket.io, Cloudinary, FCM, Twilio</sub>
-
-<img src="assets/divider.svg" width="100%" alt="" />
-
-### `08` &nbsp;activity
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com/?user=priyanshujoshi12363&background=0c0e12&border=1f242c&stroke=1f242c&ring=ffb547&fire=ffb547&currStreakNum=f2efe9&currStreakLabel=ffb547&sideNums=f2efe9&sideLabels=a9b1bc&dates=5d6672&hide_border=false&border_radius=12" width="100%" alt="GitHub streak" />
-
-<br /><br />
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/priyanshujoshi12363/priyanshujoshi12363/output/snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/priyanshujoshi12363/priyanshujoshi12363/output/snake-light.svg" />
-  <img src="https://raw.githubusercontent.com/priyanshujoshi12363/priyanshujoshi12363/output/snake-dark.svg" width="100%" alt="contribution graph being eaten by a snake" />
-</picture>
-
-</div>
+I build AI that leaves the chat window: agents that act on a real computer, hardware that listens, and the systems software underneath. Second-year B.Tech AIML at Parul University, Vadodara. Founder of **KNOC8**.
 
 <br />
 
+## Knoc8 &nbsp;<sub><code>hardware AI agent · beta</code></sub>
+
+A tiny desk companion that runs your Windows PC by voice. Hold the button, ask, and it opens YouTube, searches Google or asks an AI while a small pill on screen shows each step. Private, fully local, and a little bit alive.
+
+<img src="assets/media/knoc8-demo.gif" width="100%" alt="Real footage: pressing Knoc8, the on-screen Listening pill, and the PC opening YouTube" />
+
+<table>
+  <tr>
+    <td width="33%"><img src="assets/media/knoc8-listening.jpg" width="100%" alt="Holding Knoc8 to talk" /></td>
+    <td width="33%"><img src="assets/media/knoc8-face.jpg" width="100%" alt="Knoc8 face close-up" /></td>
+    <td width="33%"><img src="assets/media/knoc8-desk.jpg" width="100%" alt="Knoc8 on the desk next to the PC" /></td>
+  </tr>
+</table>
+
+<sub>Real footage, filmed on my desk. &nbsp;·&nbsp; Never types a password &nbsp;·&nbsp; page text is never treated as a command &nbsp;·&nbsp; works offline &nbsp;·&nbsp; <a href="https://github.com/priyanshujoshi12363/knoc8-user">knoc8-user</a></sub>
+
+<br />
+
+## KnocOS &nbsp;<sub><code>research & development</code></sub>
+
+An experimental operating system that asks what changes when AI agents, memory and intelligent services sit close to the kernel instead of in an app on top of it.
+
+<a href="https://github.com/priyanshujoshi12363/Knoc8"><img src="assets/knoc8.svg" width="100%" alt="KNOC8 — from intelligence to silicon: Hardware AI Agent, Nigixmosha, KnocOS, KnocLM Studio, KNOC8 Silicon" /></a>
+
+<br />
+
+## Nigixmosha &nbsp;<sub><code>agentic AI · audio</code></sub>
+
+Paste a chapter and get a full-cast audiobook. An AI director reads the story, finds every character, casts a voice that fits them and performs each line with emotion, in 40+ languages.
+
+<table>
+  <tr>
+    <td width="25%"><img src="assets/media/nigixmosha-studio.jpg" width="100%" alt="Nigixmosha: paste a chapter" /></td>
+    <td width="25%"><img src="assets/media/nigixmosha-cast.jpg" width="100%" alt="Nigixmosha: the AI director casts voices" /></td>
+    <td width="25%"><img src="assets/media/nigixmosha-listen.jpg" width="100%" alt="Nigixmosha: press play" /></td>
+    <td width="25%" valign="middle"><a href="https://github.com/priyanshujoshi12363/nigixmosha"><img src="assets/media/nigixmosha-banner.jpg" width="100%" alt="nigixmosha — every character, their own voice" /></a></td>
+  </tr>
+</table>
+
+<br />
+
+## CrimeGPT &nbsp;<sub><code>offline AI · public safety</code></sub>
+
+AI crime documentation and legal intelligence for police that runs fully offline: no internet, no cloud, no data leaving the station. Officers file the incident and the model suggests the applicable legal sections. Built for Kanad S.H.I.E.L.D. 2026 with the Ahmedabad Cyber Crime Branch.
+
+<table>
+  <tr>
+    <td width="50%"><img src="assets/media/crimegpt-login.jpg" width="100%" alt="CrimeGPT sign-up screen" /></td>
+    <td width="50%"><a href="https://github.com/priyanshujoshi12363/Crime-Gpt"><img src="assets/media/crimegpt-fir.jpg" width="100%" alt="CrimeGPT incident entry with AI legal section analysis" /></a></td>
+  </tr>
+</table>
+
+<br />
+
+## Also on the bench
+
+**[ARM64 web server](https://github.com/priyanshujoshi12363/assemble_web_server_library)**: an HTTP/JSON API server library in pure ARM64 assembly. No libc, just syscalls.<br />
+**[AI Launcher](https://github.com/priyanshujoshi12363/ai_launcher)**: a terminal-style Android home screen. A 50 KB APK, 4 MB of heap, made for 2 GB tablets.<br />
+**[Morse-Chat](https://github.com/priyanshujoshi12363/Morse-Chat)**: two phones talking with torch light and a camera. No internet, no Bluetooth, no SIM.
+
+<br />
+
+## Stack
+
+<img src="https://skillicons.dev/icons?i=cpp,c,py,ts,js,kotlin,pytorch,opencv,arduino,raspberrypi,linux,nodejs,fastapi,mongodb,postgres,react,nextjs,electron,docker,nginx&perline=10&theme=dark" width="100%" alt="C++, C, Python, TypeScript, JavaScript, Kotlin, PyTorch, OpenCV, Arduino, Raspberry Pi, Linux, Node.js, FastAPI, MongoDB, Postgres, React, Next.js, Electron, Docker, Nginx" />
+
+<sub>also ARM64 & RISC-V assembly, ESP32 / ESP-IDF, MediaPipe, ESP-NOW, WebSockets, React Native, Firebase</sub>
+
+<br />
+
+## Activity
+
+<img src="https://raw.githubusercontent.com/priyanshujoshi12363/priyanshujoshi12363/refs/heads/output/3d-ember.svg" width="100%" alt="3D contribution graph" />
+
+<details>
+<summary><sub>other themes: ice · aurora</sub></summary>
+<br />
+<img src="https://raw.githubusercontent.com/priyanshujoshi12363/priyanshujoshi12363/refs/heads/output/3d-ice.svg" width="100%" alt="3D contribution graph, ice theme" />
+<img src="https://raw.githubusercontent.com/priyanshujoshi12363/priyanshujoshi12363/refs/heads/output/3d-aurora.svg" width="100%" alt="3D contribution graph, aurora theme" />
+</details>
+
+<img src="https://streak-stats.demolab.com/?user=priyanshujoshi12363&background=0c0e12&border=1f242c&stroke=1f242c&ring=ffb547&fire=ffb547&currStreakNum=f2efe9&currStreakLabel=ffb547&sideNums=f2efe9&sideLabels=a9b1bc&dates=5d6672&hide_border=false&border_radius=12" width="100%" alt="GitHub streak" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/priyanshujoshi12363/priyanshujoshi12363/refs/heads/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/priyanshujoshi12363/priyanshujoshi12363/refs/heads/output/snake-light.svg" />
+  <img src="https://raw.githubusercontent.com/priyanshujoshi12363/priyanshujoshi12363/refs/heads/output/snake-dark.svg" width="100%" alt="contribution graph being eaten by a snake" />
+</picture>
+
+<br /><br />
+
 <img src="assets/footer.svg" width="100%" alt="Learn continuously. Experiment fearlessly. Execute relentlessly." />
+
+<sub><sub>Fonts: Bricolage Grotesque and JetBrains Mono (SIL OFL 1.1), embedded in the SVGs.</sub></sub>
