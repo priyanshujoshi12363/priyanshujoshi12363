@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 150" width="1000" height="150" role="img" aria-label="Learn continuously, experiment fearlessly, execute relentlessly.">
+  <style>
+    .sans{font-family:'Segoe UI',-apple-system,'Helvetica Neue',Inter,Arial,sans-serif}
+    .mono{font-family:ui-monospace,'SF Mono','Cascadia Code',Consolas,Menlo,monospace}
+    .wd{animation:lit 6s ease-in-out infinite}
+    @keyframes lit{0%,8%{opacity:.25}14%,30%{opacity:1}40%,100%{opacity:.25}}
+    .hb{fill:none;stroke:#ffb547;stroke-width:2;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:22 200;animation:beat 3s linear infinite}
+    @keyframes beat{from{stroke-dashoffset:22}to{stroke-dashoffset:-200}}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <rect x="1" y="1" width="998" height="148" rx="14" fill="#0c0e12" stroke="#1f242c" stroke-width="2"/>
+  <path d="M40 104H420L436 104L446 82L458 124L468 96L476 104H960" fill="none" stroke="#1a1f26" stroke-width="2"/>
+  <path class="hb" pathLength="200" d="M40 104H420L436 104L446 82L458 124L468 96L476 104H960"/>
+  <text class="sans" x="500" y="62" font-size="27" font-weight="600" text-anchor="middle" letter-spacing="-.3">
+    <tspan class="wd" fill="#f2efe9">Learn continuously.</tspan>
+    <tspan class="wd" style="animation-delay:2s" fill="#f2efe9">Experiment fearlessly.</tspan>
+    <tspan class="wd" style="animation-delay:4s" fill="#ffb547">Execute relentlessly.</tspan>
+  </text>
+</svg>

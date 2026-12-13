@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 214" width="480" height="214" role="img" aria-label="CodeSeek V2">
+  <style>
+    .sans{font-family:"Segoe UI",-apple-system,"Helvetica Neue",Inter,Arial,sans-serif}
+    .mono{font-family:ui-monospace,"SF Mono","Cascadia Code",Consolas,Menlo,monospace}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <rect x="1" y="1" width="478" height="212" rx="12" fill="#0c0e12" stroke="#1f242c" stroke-width="2"/>
+  <style>
+    .ln{transform-box:fill-box;transform-origin:left;animation:type 6s cubic-bezier(.3,.7,.3,1) infinite}
+    @keyframes type{0%{transform:scaleX(0)}12%,82%{transform:scaleX(1)}92%,100%{transform:scaleX(0)}}
+    .cur{animation:blink 1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
+  </style>
+  <g>
+    <rect x="318" y="22" width="138" height="76" rx="7" fill="#12161b" stroke="#262c35" stroke-width="1.5"/>
+    <circle cx="330" cy="33" r="2.5" fill="#3a424d"/><circle cx="339" cy="33" r="2.5" fill="#3a424d"/><circle cx="348" cy="33" r="2.5" fill="#3a424d"/>
+    <rect class="ln" x="330" y="46" width="44" height="5" rx="2.5" fill="#ffb547"/>
+    <rect class="ln" style="animation-delay:.25s" x="342" y="58" width="72" height="5" rx="2.5" fill="#5d6672"/>
+    <rect class="ln" style="animation-delay:.5s" x="342" y="70" width="52" height="5" rx="2.5" fill="#a9b1bc" fill-opacity=".7"/>
+    <rect class="ln" style="animation-delay:.75s" x="330" y="82" width="28" height="5" rx="2.5" fill="#5d6672"/>
+    <rect class="cur" x="364" y="80" width="5" height="9" fill="#ffb547"/>
+  </g>
+  <text class="mono" x="28" y="42" font-size="12" fill="#ffb547" letter-spacing=".5">02 / dev tools</text>
+  <text class="sans" x="27" y="82" font-size="28" font-weight="700" fill="#f2efe9" letter-spacing="-.5">CodeSeek V2</text>
+  <text class="sans" x="28" y="118" font-size="14.5" fill="#a9b1bc">An AI-powered platform for the dev workflow: smart code</text>
+  <text class="sans" x="28" y="139" font-size="14.5" fill="#a9b1bc">assistance and automation that takes the busywork out</text>
+  <text class="sans" x="28" y="160" font-size="14.5" fill="#a9b1bc">of building software.</text>
+  <line x1="28" y1="174" x2="452" y2="174" stroke="#1a1f26"/>
+  <text class="mono" x="28" y="196" font-size="12.5" fill="#5d6672">→ code-seek</text>
+</svg>
