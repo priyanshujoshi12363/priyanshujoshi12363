@@ -30,12 +30,16 @@ jobs:
           USERNAME: ${{ github.repository_owner }}
           SETTING_JSON: .github/profile-3d.json
 
-      - name: Collect 3D graphs
-        run: find . -name '3d-*.svg' -not -path './dist/*' -exec cp {} dist/ \; && ls dist
+      # dist/ is created as root by the snk container, so publish from a fresh folder
+      - name: Collect graphics
+        run: |
+          mkdir out
+          cp dist/snake-*.svg profile-3d-contrib/3d-*.svg out/
+          ls -la out
 
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
-          build_dir: dist
+          build_dir: out
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
