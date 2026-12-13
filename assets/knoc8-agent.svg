@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300" role="img" aria-label="Knoc8 Hardware AI Agent: a desk companion that runs your Windows PC by voice">
+  <style>
+    .sans{font-family:'Segoe UI',-apple-system,'Helvetica Neue',Inter,Arial,sans-serif}
+    .mono{font-family:ui-monospace,'SF Mono','Cascadia Code',Consolas,Menlo,monospace}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+    .step{animation:step 8s infinite both}
+    @media (prefers-reduced-motion:reduce){.step{opacity:0}.s0{opacity:1}}
+    @keyframes step{0%{opacity:0;transform:translateY(4px)}3%,22%{opacity:1;transform:none}25%,100%{opacity:0}}
+    .vb{transform-box:fill-box;transform-origin:center;animation:vb .55s ease-in-out infinite alternate}@keyframes vb{from{transform:scaleY(.25)}to{transform:scaleY(1)}}
+    .eye{transform-box:fill-box;transform-origin:center;animation:eye 5s infinite}@keyframes eye{0%,46%,52%,100%{transform:scaleY(1)}49%{transform:scaleY(.1)}}
+    .glow{animation:glow 2.6s ease-in-out infinite}@keyframes glow{50%{opacity:.35}}
+    .wire{fill:none;stroke:#ffb547;stroke-width:2;stroke-dasharray:5 90;stroke-linecap:round;animation:wire 2.4s linear infinite}@keyframes wire{from{stroke-dashoffset:95}to{stroke-dashoffset:0}}
+    .dot{animation:dot 1.2s ease-in-out infinite}@keyframes dot{50%{opacity:.2}}
+  </style>
+  <defs><radialGradient id="g" cx="800" cy="190" r="170" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffb547" stop-opacity=".13"/><stop offset="1" stop-color="#ffb547" stop-opacity="0"/></radialGradient></defs>
+  <rect x="1" y="1" width="998" height="298" rx="14" fill="#0c0e12" stroke="#1f242c" stroke-width="2"/>
+  <rect x="2" y="2" width="996" height="296" rx="13" fill="url(#g)"/>
+
+  <text class="mono" x="56" y="58" font-size="13" fill="#ffb547" letter-spacing="2">FLAGSHIP · HARDWARE AI AGENT</text>
+  <rect x="346" y="42" width="52" height="22" rx="11" fill="#ffb547"/><text class="mono" x="372" y="57" font-size="11" font-weight="700" fill="#0c0e12" text-anchor="middle">BETA</text>
+  <text class="sans" x="54" y="118" font-size="52" font-weight="700" fill="#f2efe9" letter-spacing="-1.5">Knoc8</text>
+  <text class="sans" x="56" y="160" font-size="18" fill="#a9b1bc">A tiny desk companion that runs your Windows PC by voice.</text>
+  <text class="sans" x="56" y="186" font-size="18" fill="#a9b1bc">Private, fully local, and a little bit alive. Hold the button, ask,</text>
+  <text class="sans" x="56" y="212" font-size="18" fill="#a9b1bc">and it opens YouTube, searches Google, asks an AI.</text>
+  <rect x="56" y="236" width="116" height="28" rx="14" fill="#12161b" stroke="#262c35"/><text class="mono" x="114.0" y="254" font-size="12" fill="#a9b1bc" text-anchor="middle">works offline</text><rect x="182" y="236" width="182" height="28" rx="14" fill="#12161b" stroke="#262c35"/><text class="mono" x="273.0" y="254" font-size="12" fill="#a9b1bc" text-anchor="middle">never types a password</text><rect x="374" y="236" width="226" height="28" rx="14" fill="#12161b" stroke="#262c35"/><text class="mono" x="487.0" y="254" font-size="12" fill="#a9b1bc" text-anchor="middle">page text is never a command</text>
+
+  <!-- on-screen pill -->
+  <rect x="708" y="40" width="200" height="36" rx="18" fill="#12161b" stroke="#262c35" stroke-width="1.5"/>
+  <circle class="dot" cx="722" cy="58" r="4" fill="#ffb547"/>
+  <text class="mono step s0" style="animation-delay:0s" x="734" y="63" font-size="13" fill="#f2efe9">listening…</text><text class="mono step s1" style="animation-delay:2s" x="734" y="63" font-size="13" fill="#f2efe9">opening YouTube</text><text class="mono step s2" style="animation-delay:4s" x="734" y="63" font-size="13" fill="#f2efe9">searching Google</text><text class="mono step s3" style="animation-delay:6s" x="734" y="63" font-size="13" fill="#f2efe9">asking an AI</text><rect class="vb" style="animation-delay:-0.00s" x="872" y="50" width="3.5" height="16" rx="1.75" fill="#ffb547"/><rect class="vb" style="animation-delay:-0.13s" x="879" y="50" width="3.5" height="16" rx="1.75" fill="#ffb547"/><rect class="vb" style="animation-delay:-0.26s" x="886" y="50" width="3.5" height="16" rx="1.75" fill="#ffb547"/><rect class="vb" style="animation-delay:-0.39s" x="893" y="50" width="3.5" height="16" rx="1.75" fill="#ffb547"/><rect class="vb" style="animation-delay:-0.52s" x="900" y="50" width="3.5" height="16" rx="1.75" fill="#ffb547"/>
+  <path class="wire" pathLength="100" d="M800 116V80"/>
+  <path d="M800 116V80" stroke="#262c35" stroke-dasharray="2 4" stroke-width="1.5"/>
+
+  <!-- the cube -->
+  <ellipse class="glow" cx="800" cy="262" rx="78" ry="12" fill="#ffb547" fill-opacity=".14"/>
+  <path d="M800 122L862 153L800 184L738 153Z" fill="#1b2027" stroke="#323a45" stroke-width="1.5"/>
+  <path d="M738 153L800 184V256L738 225Z" fill="#11151a" stroke="#2a313b" stroke-width="1.5"/>
+  <path d="M800 184L862 153V225L800 256Z" fill="#161a20" stroke="#2a313b" stroke-width="1.5"/>
+  <g transform="matrix(1 -.5 0 1 800 184)">
+    <rect x="8" y="10" width="46" height="46" rx="6" fill="#07080a"/>
+    <rect class="eye" x="17" y="22" width="8" height="14" rx="4" fill="#ffb547"/>
+    <rect class="eye" x="37" y="22" width="8" height="14" rx="4" fill="#ffb547"/>
+    <path d="M24 44q7 5 14 0" fill="none" stroke="#ffb547" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <path d="M770 240C770 270 860 285 930 270S980 250 998 252" fill="none" stroke="#2a313b" stroke-width="4" stroke-linecap="round"/>
+  <text class="mono" x="900" y="232" font-size="10" fill="#5d6672">USB-C</text>
+</svg>

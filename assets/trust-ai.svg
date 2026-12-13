@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 214" width="480" height="214" role="img" aria-label="trust-ai">
+  <style>
+    .sans{font-family:'Segoe UI',-apple-system,'Helvetica Neue',Inter,Arial,sans-serif}
+    .mono{font-family:ui-monospace,'SF Mono','Cascadia Code',Consolas,Menlo,monospace}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+    .n{transform-origin:387px 84px;animation:n 3.2s cubic-bezier(.5,0,.3,1) infinite alternate}@keyframes n{from{transform:rotate(-70deg)}to{transform:rotate(62deg)}}
+  </style>
+  <rect x="1" y="1" width="478" height="212" rx="12" fill="#0c0e12" stroke="#1f242c" stroke-width="2"/>
+  <path d="M335 84a52 52 0 0 1 104 0" fill="none" stroke="#262c35" stroke-width="6" stroke-linecap="round"/>
+    <path d="M422 47a52 52 0 0 1 17 37" fill="none" stroke="#ffb547" stroke-width="6" stroke-linecap="round"/><line x1="387" y1="34" x2="387" y2="44" stroke="#5d6672" stroke-width="2" transform="rotate(-80 387 84)"/><line x1="387" y1="34" x2="387" y2="40" stroke="#5d6672" stroke-width="2" transform="rotate(-64 387 84)"/><line x1="387" y1="34" x2="387" y2="40" stroke="#5d6672" stroke-width="2" transform="rotate(-48 387 84)"/><line x1="387" y1="34" x2="387" y2="44" stroke="#5d6672" stroke-width="2" transform="rotate(-32 387 84)"/><line x1="387" y1="34" x2="387" y2="40" stroke="#5d6672" stroke-width="2" transform="rotate(-16 387 84)"/><line x1="387" y1="34" x2="387" y2="40" stroke="#5d6672" stroke-width="2" transform="rotate(0 387 84)"/><line x1="387" y1="34" x2="387" y2="44" stroke="#5d6672" stroke-width="2" transform="rotate(16 387 84)"/><line x1="387" y1="34" x2="387" y2="40" stroke="#5d6672" stroke-width="2" transform="rotate(32 387 84)"/><line x1="387" y1="34" x2="387" y2="40" stroke="#ffb547" stroke-width="2" transform="rotate(48 387 84)"/><line x1="387" y1="34" x2="387" y2="44" stroke="#ffb547" stroke-width="2" transform="rotate(64 387 84)"/><line x1="387" y1="34" x2="387" y2="40" stroke="#ffb547" stroke-width="2" transform="rotate(80 387 84)"/>
+    <g class="n"><line x1="387" y1="84" x2="387" y2="44" stroke="#f2efe9" stroke-width="2.5" stroke-linecap="round"/></g>
+    <circle cx="387" cy="84" r="5" fill="#0c0e12" stroke="#f2efe9" stroke-width="2"/>
+    <text class="mono" x="387" y="99" font-size="9" fill="#5d6672" text-anchor="middle">25 signals</text>
+  <text class="mono" x="28" y="42" font-size="12" fill="#ffb547" letter-spacing=".5">ai / security</text>
+  <text class="sans" x="27" y="82" font-size="28" font-weight="700" fill="#f2efe9" letter-spacing="-.5">trust-ai</text>
+  <text class="sans" x="28" y="118" font-size="14.5" fill="#a9b1bc">Fraud, risk and account-takeover detection for Node.js.</text>
+  <text class="sans" x="28" y="139" font-size="14.5" fill="#a9b1bc">A rule engine scores 25 signals across 6 categories; the</text>
+  <text class="sans" x="28" y="160" font-size="14.5" fill="#a9b1bc">model only explains the decision. Zero dependencies.</text>
+  <line x1="28" y1="174" x2="452" y2="174" stroke="#1a1f26"/>
+  <text class="mono" x="28" y="196" font-size="12.5" fill="#5d6672">→ Trust</text>
+</svg>

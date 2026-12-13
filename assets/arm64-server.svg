@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 214" width="480" height="214" role="img" aria-label="ARM64 Web Server">
+  <style>
+    .sans{font-family:'Segoe UI',-apple-system,'Helvetica Neue',Inter,Arial,sans-serif}
+    .mono{font-family:ui-monospace,'SF Mono','Cascadia Code',Consolas,Menlo,monospace}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+    .t{animation:t 6s steps(1) infinite both}@keyframes t{0%{opacity:0}5%,88%{opacity:1}100%{opacity:0}}.ok{animation:ok 6s infinite}@keyframes ok{0%,55%{opacity:0}60%,88%{opacity:1}100%{opacity:0}}
+  </style>
+  <rect x="1" y="1" width="478" height="212" rx="12" fill="#0c0e12" stroke="#1f242c" stroke-width="2"/>
+  <rect x="318" y="22" width="138" height="76" rx="7" fill="#12161b" stroke="#262c35" stroke-width="1.5"/><text class="mono t" style="animation-delay:0.0s" x="328" y="40" font-size="9.5"><tspan fill="#ffb547">mov</tspan><tspan fill="#a9b1bc"> x8, #198</tspan></text><text class="mono t" style="animation-delay:0.5s" x="328" y="52" font-size="9.5"><tspan fill="#ffb547">svc</tspan><tspan fill="#a9b1bc"> #0</tspan></text><text class="mono t" style="animation-delay:1.0s" x="328" y="64" font-size="9.5"><tspan fill="#ffb547">mov</tspan><tspan fill="#a9b1bc"> x8, #202</tspan></text><text class="mono t" style="animation-delay:1.5s" x="328" y="76" font-size="9.5"><tspan fill="#ffb547">svc</tspan><tspan fill="#a9b1bc"> #0</tspan></text>
+    <g class="ok"><rect x="326" y="82" width="122" height="12" rx="3" fill="#ffb547" fill-opacity=".15"/><text class="mono" x="330" y="91" font-size="9" fill="#ffb547">HTTP/1.1 200 OK</text></g>
+  <text class="mono" x="28" y="42" font-size="12" fill="#ffb547" letter-spacing=".5">systems / assembly</text>
+  <text class="sans" x="27" y="82" font-size="28" font-weight="700" fill="#f2efe9" letter-spacing="-.5">ARM64 Web Server</text>
+  <text class="sans" x="28" y="118" font-size="14.5" fill="#a9b1bc">An HTTP/JSON API server library in pure ARM64 assembly.</text>
+  <text class="sans" x="28" y="139" font-size="14.5" fill="#a9b1bc">No libc, no C runtime, just raw Linux syscalls, with</text>
+  <text class="sans" x="28" y="160" font-size="14.5" fill="#a9b1bc">route-based handlers out of the box.</text>
+  <line x1="28" y1="174" x2="452" y2="174" stroke="#1a1f26"/>
+  <text class="mono" x="28" y="196" font-size="12.5" fill="#5d6672">→ assemble_web_server_library</text>
+</svg>
